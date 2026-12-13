@@ -3,56 +3,79 @@
 
 <head>
     <!-- ==========================================
-         META TAGS & SEO
+         META TAGS & CORE SEO
     ========================================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="author" content="Lalan Kumar">
+    <meta name="creator" content="Lalan Kumar">
+    <meta name="publisher" content="Lalan Kumar">
     <meta name="theme-color" content="#0B1120">
     <meta name="color-scheme" content="dark light">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-    <title>Lalan Kumar | Electrical Engineering Student Portfolio</title>
-    <meta name="description" content="Explore Lalan Kumar's portfolio featuring Diploma Electrical Engineering, technical skills, engineering projects, web development, education and achievements in Bihar, India.">
-    <meta name="keywords" content="Lalan Kumar, Lalan Kumar Electrical, Lalan Kumar Portfolio, Electrical Engineering, Diploma Electrical Engineering, Web Developer, AI, Technology, Polytechnic Bihar">
-    
+    <title>Lalan Kumar | Diploma in Electrical Engineering Student Portfolio</title>
+    <meta name="description" content="Official portfolio of Lalan Kumar, a Diploma in Electrical Engineering student at Government Polytechnic Banka, Bihar. Explore technical skills, web development projects, internship training, and education.">
+    <meta name="keywords" content="Lalan Kumar, Lalan Kumar Portfolio, Lalan Kumar Electrical Engineering, Government Polytechnic Banka, Diploma Electrical Engineering Bihar, SBTE Bihar, Web Development, LK Studio">
+
     <link rel="canonical" href="https://lalanportfolio.vercel.app/">
 
     <!-- ==========================================
-         OPEN GRAPH / FACEBOOK
+         OPEN GRAPH / SOCIAL SHARING (WhatsApp, LinkedIn, Facebook)
     ========================================== -->
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://lalanportfolio.vercel.app/">
-    <meta property="og:title" content="Lalan Kumar | Electrical Engineering Student Portfolio">
-    <meta property="og:description" content="Official portfolio of Lalan Kumar, a Diploma Electrical Engineering student interested in electrical engineering, technology, web development and practical projects.">
-    <meta property="og:image" content="https://lalanportfolio.vercel.app/assets/images/preview.jpg">
-    <meta property="og:image:alt" content="Lalan Kumar Electrical Engineering Portfolio">
     <meta property="og:site_name" content="Lalan Kumar Portfolio">
+    <meta property="og:title" content="Lalan Kumar | Electrical Engineering Student Portfolio">
+    <meta property="og:description" content="Official portfolio of Lalan Kumar — Diploma in Electrical Engineering student at Government Polytechnic Banka, Bihar. Skills, projects, training, and tech journey.">
+    <meta property="og:image" content="https://lalanportfolio.vercel.app/assets/images/preview.jpg">
+    <meta property="og:image:secure_url" content="https://lalanportfolio.vercel.app/assets/images/preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Lalan Kumar Electrical Engineering Student Portfolio Preview">
+    <meta property="profile:first_name" content="Lalan">
+    <meta property="profile:last_name" content="Kumar">
 
     <!-- ==========================================
-         TWITTER CARDS
+         TWITTER / X CARDS
     ========================================== -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Lalan Kumar | Electrical Engineering Student Portfolio">
-    <meta name="twitter:description" content="Explore Lalan Kumar's education, skills, projects and technology journey.">
+    <meta name="twitter:description" content="Explore Lalan Kumar's education, electrical engineering skills, projects, and technology journey from Bihar, India.">
     <meta name="twitter:image" content="https://lalanportfolio.vercel.app/assets/images/preview.jpg">
+    <meta name="twitter:image:alt" content="Lalan Kumar Portfolio Preview">
 
     <!-- ==========================================
-         FAVICON & PWA MANIFEST
+         FAVICON, LOGO & PWA MANIFEST
     ========================================== -->
     <link rel="manifest" href="manifest.json">
-    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-    <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/images/logo.png">
 
     <!-- ==========================================
-         FONTS & ICONS
+         PERFORMANCE: PRECONNECT & PRELOAD CRITICAL IMAGES
     ========================================== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <!-- Fast LCP (Largest Contentful Paint) ke liye critical images preload -->
+    <link rel="preload" as="image" href="assets/images/profile.png" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/logo.png">
+
+    <!-- ==========================================
+         FONTS & ICONS (Non-Render-Blocking Font Awesome)
+    ========================================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </noscript>
 
     <!-- ==========================================
          STYLESHEETS
@@ -75,24 +98,86 @@
     <link rel="stylesheet" href="css/sidebar.css">
 
     <!-- ==========================================
-         JSON-LD SCHEMA (STRUCTURED DATA)
+         JSON-LD STRUCTURED DATA (GOOGLE RICH RESULTS)
     ========================================== -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Lalan Kumar",
-        "url": "https://lalanportfolio.vercel.app/",
-        "jobTitle": "Diploma Electrical Engineering Student",
-        "description": "Diploma Electrical Engineering student interested in electrical engineering, technology, web development and practical projects.",
-        "knowsAbout": [
-            "Electrical Engineering",
-            "Web Development",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Technology",
-            "Engineering Projects"
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://lalanportfolio.vercel.app/#website",
+                "url": "https://lalanportfolio.vercel.app/",
+                "name": "Lalan Kumar Portfolio",
+                "description": "Official portfolio of Lalan Kumar, Diploma in Electrical Engineering student from Bihar, India.",
+                "inLanguage": "en-IN",
+                "publisher": {
+                    "@id": "https://lalanportfolio.vercel.app/#person"
+                },
+                "image": {
+                    "@type": "ImageObject",
+                    "@id": "https://lalanportfolio.vercel.app/#previewimage",
+                    "url": "https://lalanportfolio.vercel.app/assets/images/preview.jpg",
+                    "width": 1200,
+                    "height": 630,
+                    "caption": "Lalan Kumar Electrical Engineering Portfolio"
+                }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://lalanportfolio.vercel.app/#profilepage",
+                "url": "https://lalanportfolio.vercel.app/",
+                "name": "Lalan Kumar | Electrical Engineering Student Portfolio",
+                "isPartOf": {
+                    "@id": "https://lalanportfolio.vercel.app/#website"
+                },
+                "mainEntity": {
+                    "@id": "https://lalanportfolio.vercel.app/#person"
+                },
+                "primaryImageOfPage": {
+                    "@id": "https://lalanportfolio.vercel.app/#previewimage"
+                },
+                "inLanguage": "en-IN"
+            },
+            {
+                "@type": "Person",
+                "@id": "https://lalanportfolio.vercel.app/#person",
+                "name": "Lalan Kumar",
+                "alternateName": "LK Studio",
+                "url": "https://lalanportfolio.vercel.app/",
+                "image": {
+                    "@type": "ImageObject",
+                    "@id": "https://lalanportfolio.vercel.app/#profileimage",
+                    "url": "https://lalanportfolio.vercel.app/assets/images/profile.png",
+                    "caption": "Lalan Kumar Profile Photo"
+                },
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://lalanportfolio.vercel.app/assets/images/logo.png"
+                },
+                "jobTitle": "Diploma in Electrical Engineering Student",
+                "description": "Diploma in Electrical Engineering student at Government Polytechnic Banka, Bihar, focused on electrical engineering, practical projects, and web development.",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Government Polytechnic Banka"
+                },
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Banka",
+                    "addressRegion": "Bihar",
+                    "addressCountry": "IN"
+                },
+                "knowsAbout": [
+                    "Electrical Engineering",
+                    "Electrical Measurement and Instruments",
+                    "Web Development",
+                    "HTML",
+                    "CSS",
+                    "JavaScript",
+                    "3D Printing",
+                    "Engineering Projects"
+                ]
+            }
         ]
     }
     </script>
@@ -101,18 +186,30 @@
 <body>
 
     <!-- ==========================================
-         NOSCRIPT FALLBACK
+         ACCESSIBILITY: SKIP TO MAIN CONTENT
+    ========================================== -->
+    <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+        Skip to main content
+    </a>
+
+    <!-- ==========================================
+         NOSCRIPT & CRAWLER FALLBACK
     ========================================== -->
     <noscript>
-        <div style="background-color: #f8d7da; color: #721c24; padding: 20px; text-align: center; font-family: sans-serif;">
-            <strong>Warning:</strong> JavaScript is disabled in your browser. Please enable JavaScript for the best experience on this portfolio.
+        <div style="background-color:#0B1120;color:#F8FAFC;padding:24px;text-align:center;font-family:Inter,sans-serif;border-bottom:1px solid #1E293B;">
+            <img src="assets/images/logo.png" alt="Lalan Kumar Logo" width="48" height="48" style="border-radius:8px;margin-bottom:10px;">
+            <h1 style="margin:0 0 8px;font-size:1.5rem;">Lalan Kumar — Electrical Engineering Student Portfolio</h1>
+            <p style="margin:0 auto 12px;max-width:600px;color:#CBD5E1;">
+                Diploma in Electrical Engineering student at Government Polytechnic Banka, Bihar. Please enable JavaScript in your browser to view the interactive portfolio.
+            </p>
+            <img src="assets/images/profile.png" alt="Lalan Kumar Profile Photo" width="120" height="120" style="border-radius:50%;object-fit:cover;">
         </div>
     </noscript>
 
     <!-- ==========================================
          GLOBAL UI ELEMENTS
     ========================================== -->
-    <div id="loader" class="preloader"></div>
+    <div id="loader" class="preloader" aria-hidden="true"></div>
     <div id="scroll-progress" aria-hidden="true"></div>
     <div id="cursor" aria-hidden="true"></div>
     <canvas id="particles" aria-hidden="true"></canvas>
@@ -126,17 +223,17 @@
     <!-- ==========================================
          MAIN CONTENT AREA
     ========================================== -->
-    <main id="main-content">
-        <!-- Components will be dynamically injected here by JS -->
+    <main id="main-content" tabindex="-1">
+        <!-- Components dynamically injected by js/app.js -->
         <section id="hero" aria-label="Introduction"></section>
-        <section id="about" aria-label="About Me"></section>
+        <section id="about" aria-label="About Lalan Kumar"></section>
         <section id="education" aria-label="Education Background"></section>
         <section id="skills" aria-label="Technical Skills"></section>
-        <section id="experience" aria-label="Work Experience"></section>
-        <section id="projects" aria-label="My Projects"></section>
+        <section id="experience" aria-label="Internship and Training"></section>
+        <section id="projects" aria-label="Projects"></section>
         <section id="gallery" aria-label="Photo Gallery"></section>
-        <section id="certificates" aria-label="Certifications"></section>
-        <section id="resume" aria-label="Resume & CV"></section>
+        <section id="certificates" aria-label="Certifications and Training"></section>
+        <section id="resume" aria-label="Resume and CV"></section>
         <section id="blog" aria-label="Latest Blog Posts"></section>
         <section id="dashboard" aria-label="Personal Dashboard"></section>
         <section id="contact" aria-label="Contact Information"></section>
@@ -167,10 +264,10 @@
         if ("serviceWorker" in navigator) {
             window.addEventListener("load", () => {
                 navigator.serviceWorker.register("./sw.js")
-                    .then(registration => {
-                        console.log("Service Worker registered successfully:", registration.scope);
+                    .then((registration) => {
+                        console.log("Service Worker registered:", registration.scope);
                     })
-                    .catch(error => {
+                    .catch((error) => {
                         console.error("Service Worker registration failed:", error);
                     });
             });
@@ -178,4 +275,5 @@
     </script>
 
 </body>
-</html>
+        </html>
+        
